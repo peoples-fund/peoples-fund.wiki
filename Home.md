@@ -6,12 +6,12 @@ Welcome to the peoples-fund wiki!
 
 Activity | Description | Status |
 --- | --- | --- | ---
-1. [[Requirements analysis]] | Communication interface between tech and non-tech people | Ongoing |
-2. [[Tech architecture]] | Web (CMS) platform | Ongoing |
-3. [[Design]] | (Graphical) Theme | Not started | 
-4. [[Construction]] | Building the website | Not started | 
-5. [[Testing]] | - | Not started | 
-6. [[Maintenance and deployment]] | - | Not started
+1. Requirements analysis | Communication interface between tech and non-tech people | Ongoing |
+2. Tech architecture | Web (CMS) platform | Ongoing |
+3. Design | (Graphical) Theme | Not started | 
+4. Construction | Building the website | Not started | 
+5. Testing | - | Not started | 
+6. Maintenance and deployment | - | Not started
 
 
 # Communication
