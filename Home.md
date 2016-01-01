@@ -14,6 +14,11 @@ Activity | Description | Status |
 6. [[Maintenance and deployment]] | - | Not started
 
 
+# Communication
+
+TBD
+
+
 # People involved
 
 Name | Project roles | Skills (experience: 1-5)
