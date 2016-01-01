@@ -24,5 +24,5 @@ TBD
 Name | Project roles | Skills (experience: 1-5)
 ---|---|---|---
 Frederik | Volunteer coordination |
-Tord | | Drupal (2), WordPress (2), PHP (2), JavaScript (1), jQuery (1), Documentation (2), Testing (4), MySQL (1)
+Tord | Tech lead | Drupal (2), WordPress (2), PHP (2), JavaScript (1), jQuery (1), Documentation (2), Testing (4), MySQL (1)
 Marie | | JavaScript, HTML5, CSS, PHP, MySQL, jQuery
