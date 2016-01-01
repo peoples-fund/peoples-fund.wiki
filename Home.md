@@ -16,8 +16,8 @@ Activity | Description | Status |
 
 # People involved
 
-Name | Project roles | Skills (experience: 0-5)
+Name | Project roles | Skills (experience: 1-5)
 ---|---|---|---
 Frederik | Volunteer coordination |
-Tord | | Drupal (2), WordPress (3), PHP (2), JavaScript (1), jQuery (1), Documentation (3), Testing (4)
+Tord | | Drupal (2), WordPress (2), PHP (2), JavaScript (1), jQuery (1), Documentation (2), Testing (4), MySQL (1)
 Marie | | JavaScript, HTML5, CSS, PHP, MySQL, jQuery
