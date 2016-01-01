@@ -4,15 +4,14 @@ Welcome to the peoples-fund wiki!
 
 # Project status and overview
 
-Activity | Status |
---- | --- | ---
-1. [[Requirements analysis]] | Ongoing |
-2. [[Website structure]] | Ongoing | 
-3. [[Tech architecture]] | Ongoing |
-4. [[Design]] | Not started | 
-5. [[Construction]] | Not started | 
-6. [[Testing]] | Not started | 
-7. [[Maintenance and deployment]] | Not started
+Activity | Description | Status |
+--- | --- | --- | ---
+1. [[Requirements analysis]] | Communication interface between tech and non-tech people | Ongoing |
+2. [[Tech architecture]] | Web (CMS) platform | Ongoing |
+3. [[Design]] | (Graphical) Theme | Not started | 
+4. [[Construction]] | Building the website | Not started | 
+5. [[Testing]] | - | Not started | 
+6. [[Maintenance and deployment]] | - | Not started
 
 
 # People involved
