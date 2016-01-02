@@ -16,7 +16,7 @@ Activity | Description | Status |
 
 # Communication
 
-TBD
+[Google Group](https://groups.google.com/forum/#!forum/peoples-fund-web-development)
 
 
 # People involved
