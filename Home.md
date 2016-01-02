@@ -23,6 +23,6 @@ TBD
 
 Name | Project roles | Tech skills (experience: 1-5) | Time zone
 ---|---|---|---|---
-Frederik | Founder, Chairman, Volunteer coordinator | | GMT-5
+Frederik | Founder, Volunteer coordinator | | GMT-5
 Tord | Tech lead | Drupal (2), WordPress (2), PHP (2), JavaScript (1), jQuery (1), Documentation (2), Testing (4), MySQL (1) | GMT+1
 Marie | | JavaScript, HTML5, CSS, PHP, MySQL, jQuery
