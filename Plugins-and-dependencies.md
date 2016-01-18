@@ -12,6 +12,17 @@ Please make sure these are activated in Jetpack:
   * Twitter
   * Facebook
 * Enhanced distribution?
+* Protect
+* Site stats
+* Custom CSS
+* Shortcode embeds
+* Extra sidebar widgets?
+* Spelling and Grammar
+* WP.me Shortlinks?
+* Subscriptions - email notifications when new articles are published <--- Do we want this?
+* Gravatar Hovercards?
+* Beautiful Math
+* 
 * Wordpress.com tools
   * More statistics?
   * Auto-update of plugins
