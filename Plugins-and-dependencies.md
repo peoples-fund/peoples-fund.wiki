@@ -22,10 +22,15 @@ Please make sure these are activated in Jetpack:
 * Subscriptions - email notifications when new articles are published <--- Do we want this?
 * Gravatar Hovercards?
 * Beautiful Math
-* 
+* Contact form
+* Omnisearch (?)
+* Widget Visibility?
+* JSON API?
+* **Mobile Theme**
 * Wordpress.com tools
   * More statistics?
   * Auto-update of plugins
+  * Likes?
 
 
 
