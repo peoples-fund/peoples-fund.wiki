@@ -1,7 +1,12 @@
 
+## Paid Memberships Pro
+
+
+## Updraft Plus
+
+
 ## Jetpack
 Please make sure these are activated in Jetpack:
-* Photon - helps to load images faster
 * Monitor
 * Protect
 * Sharing (auto-sharing of publicized articles)
@@ -25,15 +30,16 @@ Please make sure these are activated in Jetpack:
 * Contact form
 * Omnisearch (?)
 * Widget Visibility?
-* JSON API?
+* JSON API? - May be needed for auto-backup for Updraft Plus
 * **Mobile Theme**
+* Related Posts?
+* Markdown <--- Yesbox!
+* *Site Verification*
 * Wordpress.com tools
   * More statistics?
   * Auto-update of plugins
   * Likes?
+  * Photon - helps to load images faster
 
-
-
-## Paid Memberships Pro
 
 
