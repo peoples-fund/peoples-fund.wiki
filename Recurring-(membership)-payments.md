@@ -10,6 +10,3 @@ Explanation:
 * rec: recurring
 * ext: extension
 * currency is in US dollars
-
-
-> Yes, Subscriptions is an expensive plugin. That's because subscriptions are a very, very complicated product type. You could try to write your own but you'd quickly spend far more than $199 in your own time getting it done.
