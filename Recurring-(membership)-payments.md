@@ -8,9 +8,9 @@ currency: US dollars
 
 Plugin | Cost | Notes
 ---|---|---
-WP Woocommerce+[rec ext](https://www.woothemes.com/products/woocommerce-subscriptions/) | $199/yr |
+WP Woocommerce + [rec ext](https://www.woothemes.com/products/woocommerce-subscriptions/) | $199/yr |
 WP Paid Memberships Pro | 0 | 97/yr for premium support
-WP Give + Stripe gateway + rec ext | 62/yr + 127/yr |
+WP Give + [Stripe gateway](https://givewp.com/addons/stripe-gateway/) + [rec ext](https://givewp.com/addons/recurring-donations/) | 62/yr + 127/yr |
 
 
 
