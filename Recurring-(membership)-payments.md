@@ -10,3 +10,6 @@ Explanation:
 * rec: recurring
 * ext: extension
 * currency is in US dollars
+
+Other alternatives to look at:
+* http://codecanyon.net/item/wp-full-stripe/5266365
