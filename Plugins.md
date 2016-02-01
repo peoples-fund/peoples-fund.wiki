@@ -17,4 +17,7 @@
 * [Credit Tracker](https://wordpress.org/plugins/credit-tracker/)
 * [ACF Media Credit](https://wordpress.org/plugins/acf-media-credit/)
 
+Special:
+* https://wordpress.org/plugins/featured-image-caption/
+
 
