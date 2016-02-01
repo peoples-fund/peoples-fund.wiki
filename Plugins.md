@@ -11,5 +11,10 @@
 ## Social media
 * jetpack
 
+## Image/media credit
+
+* [Media Credit](https://wordpress.org/plugins/media-credit/)
+* [Credit Tracker](https://wordpress.org/plugins/credit-tracker/)
+* [ACF Media Credit](https://wordpress.org/plugins/acf-media-credit/)
 
 
