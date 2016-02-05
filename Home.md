@@ -10,7 +10,7 @@ Activity | Description | Status |
 2. Tech architecture | Web (CMS) platform | Ongoing |
 3. Design | (Graphical) Theme | Not started | 
 4. Construction | Building the website, including programming | Not started | 
-5. Testing | - | Not started | 
+5. Testing | Parts examples: Security, Performance, Mobile and desktop, Browsers, etc | Not started | 
 6. Maintenance and deployment | - | Not started
 
 
