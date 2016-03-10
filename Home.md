@@ -8,8 +8,8 @@ Activity | Description | Status |
 --- | --- | --- | ---
 1. Requirements analysis | Communication interface between tech and non-tech people | Ongoing |
 2. Tech architecture | Web (CMS) platform | Ongoing |
-3. Design | (Graphical) Theme | Not started | 
-4. Construction | Building the website, including programming | Not started | 
+3. Design | (Graphical) Theme | Ongoing | 
+4. Construction | Building the website, including programming | Ongoing | 
 5. Testing | Parts examples: Security, Performance, Mobile and desktop, Browsers, etc | Not started | 
 6. Maintenance and deployment | - | Not started
 
