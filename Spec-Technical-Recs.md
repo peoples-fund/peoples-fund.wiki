@@ -5,16 +5,31 @@ Approved by _________ on ________
 
 These are the requirements for the version of the website for the autumn 2016. Future requirements - for when the application process opens (probably during 2017) - are stored in a separate document
 
-Please note that these requirements may change in the future. This may result in data loss and other consequences in the future if we (for example) change technical systems
+Please note that these requirements may change in the future. This may result in data loss and other consequences in the future if we (for example) change technical systems. For more information about risks, please see a separate document
 
 
 # Functional requirements
 
 ## Website profile/login
 * Priority: High
-* Description: People are able to not only view the website but also create a log in. *This will be the important interface to the future functionality* when we want users to vote, and when we want people to search for funds
+* Description: People are able to not only view the website but also create a log in
 
-# Website Membership
+### Storage of user information
+
+Name | Priority | Notes
+---|---|---
+Email | Essential |
+Password | Essential |
+Membership | - | See below
+Country | Low |
+Gender | Low |
+Age | Low |
+TBD: More? |
+
+### Website Membership
+* Priority: High
+* Description: A user who has a login can become a member. The membership status will be stored in a database. This will be the important interface to the future functionality* when we want users to vote, and when we want people to search for funds
+
 The categories that we want for logged-in users:
 
 User group | Notes
@@ -23,18 +38,7 @@ Admins |
 Members |
 Non-members | 
 
-Applicants for funds can be members or non-members
-
-## Storage of user information
-
-Name | Priority | Notes
----|---|---
-Email | Essential |
-Password | Essential |
-Country | Low |
-Gender | Low |
-Age | Low |
-TBD: More? |
+(Applicants for funds can be members or non-members)
 
 ## Recurring payments
 * Priority: High
@@ -70,10 +74,10 @@ TBD: More? |
 * Priority: Low/medium
 * Description: 
 
-## One-time donations visible for admins
+### One-time donations visible for admins
 * Priority:
 
-## One-time donations visible for user
+### One-time donations visible for user
 * Priority:
 
 ## Stripe integration for payments (both recurring and donation)
