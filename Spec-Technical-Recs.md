@@ -66,6 +66,10 @@ Non-members |
 
 ### Storing history of recurring payments for each user
 
+### Stripe integration for recurring payments
+* Priority: High
+* Description: 
+
 ## Making one-time donations
 
 ### Connecting one-time donations to membership
@@ -80,9 +84,9 @@ Non-members |
 ### One-time donations visible for user
 * Priority:
 
-## Stripe integration for payments (both recurring and donation)
+### Stripe integration for one-time donations
 * Priority: High
-* Description: 
+* Description:
 
 
 # Non-functional requirements
