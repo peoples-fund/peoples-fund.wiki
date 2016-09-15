@@ -31,7 +31,26 @@ Priorities: Low, Medium, High, Essential
 * Description: Knowing which members are registered on the website
 * Future: *This will be the important interface in the future* if we want users to vote, or if we want people to search for fund
 
-###
+### User group 1: Admins
+
+### User group 2: Applicants
+*Question: Do user have to be members to apply for funds?*
+
+### User group 3: Members
+
+
+### Store user email
+and password
+
+### Store _______
+
+### Recurring payments visible for admins
+
+### Recurring payments visible for user
+
+### One-time donations visible for admins
+
+### One-time donations visible for user
 
 ### Recurring payments
 * Priority: High
@@ -45,6 +64,8 @@ Priorities: Low, Medium, High, Essential
 
 ### Allowing memberships without payments
 * *Is this something that we still want?*
+
+### Different recurring payment amounts depending on country
 
 ### Storing history of recurring payments for each user
 
