@@ -20,7 +20,8 @@ The People's Fund has various ways to communicate outward:
 # Target groups
 
 ## Young professionals and students in High-income countries
-> 18-40 year old's primarily, i.e. Young/mid-career professionals and students. Our intended primary source of funding, a bit of a people's movement appeal, a dash of grassroots, so a modern look, large images, not very dissimilar to what amnesty and the Global Fund to Fight TB, Aids and Malaria are doing. But still highly professional and clean, we're investing people's money on their behalf so we want to signal that we're capable of doing that in a responsible way.
+> 18-40 year old's primarily, 
+i.e. Young/mid-career professionals and students. Our intended primary source of funding, a bit of a people's movement appeal, a dash of grassroots, so a modern look, large images, not very dissimilar to what amnesty and the Global Fund to Fight TB, Aids and Malaria are doing. But still highly professional and clean, we're investing people's money on their behalf so we want to signal that we're capable of doing that in a responsible way.
 
 * Priority: High
 * Target roles: Contributing, volunteering, rating and voting
@@ -55,12 +56,10 @@ Our primary rating and voting group: We aim for this to be our major membership 
 * Considerations: 
 
 # Scenarios
-("Use cases")
-
-For example: ___________________
 
 TBD
 
-# User reqs
+For example:
+* User A has heard of the organization through a friend and visits the website interested in learning more and potentially becoming a member
 
-TBD
+
