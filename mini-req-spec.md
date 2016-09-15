@@ -97,3 +97,13 @@ and password
 * Priority: Essential
 * 
 ### Applying for funds
+
+## Non-functional reqs
+
+### Security
+
+Please contact Tord separately
+
+Credit card information will not be stored by us
+
+https?
