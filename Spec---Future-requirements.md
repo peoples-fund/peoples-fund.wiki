@@ -1,5 +1,11 @@
 
 
+## *Funding application ("Apply for funding")*
+Aka: "Project application submission portal"
+
+Will most probably be put on the website (rather than in a separate portal) so everything easily integrated into one plugin/module
+
+
 ## *Funding evaluation system*
 
 > Step 1: Alignment with local country priorities using data from http://data.myworld2015.org - only projects that align with the top 5 priorities within the country can be funded. Data will have to be corrected for gender and education level. 
