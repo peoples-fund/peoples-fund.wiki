@@ -31,21 +31,26 @@ Priorities: Low, Medium, High, Essential
 * Description: Knowing which members are registered on the website
 * Future: *This will be the important interface in the future* if we want users to vote, or if we want people to search for fund
 
-### User group 1: Admins
+The categories that we want for logged-in users:
 
-### User group 2: Applicants
-*Question: Do user have to be members to apply for funds?*
+User group | Notes
+---|---
+Admins |
+Applicants |
+Members |
+Non-members |
 
-### User group 3: Members
 
-### Store user email
-and password
-* Priority: High
+### Storage of user information
 
-### Store user country
-* Priority: Low
-
-### Store _______
+Name | Priority | Notes
+---|---|---
+Email | Essential
+Password | Essential
+Country | Low?
+Gender | Low?
+Age | Low?
+TBD: More? |
 
 ### Recurring payments visible for admins
 
@@ -102,8 +107,5 @@ and password
 
 ### Security
 
-Please contact Tord separately
-
 Credit card information will not be stored by us
 
-https?
