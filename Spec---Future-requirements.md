@@ -26,6 +26,15 @@ Will most probably be put on the website (rather than in a separate portal) so e
  
 
 
+
+## Blog posts (news items)
+
+### Website and social media synchronized
+* Priority: high
+
+> We will write news updates every once in a while. Posts to Website, facebook and twitter in synchrony is exactly what we want.
+
+
 ## *Languages other than English*
 will be a likely step at a later stage.
 
