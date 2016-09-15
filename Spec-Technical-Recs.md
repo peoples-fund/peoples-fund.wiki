@@ -10,11 +10,11 @@ Please note that these requirements may change in the future. This may result in
 
 # Functional requirements
 
-## Website profile/login
+## User website profiles
 * Priority: High
-* Description: People are able to not only view the website but also create a log in
+* Description: People can create a profile on the website and log in
 
-### Storage of user information
+### User information stored
 
 Name | Priority | Notes
 ---|---|---
@@ -26,9 +26,9 @@ Gender | Low |
 Age | Low |
 TBD: More? |
 
-### Website Membership
+### Website and organization membership
 * Priority: High
-* Description: A user who has a login can become a member. The membership status will be stored in a database. This will be the important interface to the future functionality* when we want users to vote, and when we want people to search for funds
+* Description: A user who has a login can become a member. The membership status will be stored in a database. *This will be the important interface to the future functionality* when we want users to vote, and when we want people to search for funds
 
 The categories that we want for logged-in users:
 
