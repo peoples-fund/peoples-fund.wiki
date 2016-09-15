@@ -1,3 +1,6 @@
+Approved by _________ on ________
+
+
 # Introduction
 
 ## Context
@@ -9,76 +12,82 @@ Please note that these requirements may change in the future, especially the fun
 
 # Functional requirements
 
-### Website profile/login/membership
+## Website profile/login/membership
 * Priority: (Tord's guess: High)
-* Description: Knowing which members are registered on the website
-* Future: *This will be the important interface in the future* if we want users to vote, or if we want people to search for fund
+* Description: People are able to not only view the website but also log in. *This will be the important interface to the future functionality* when we want users to vote, and when we want people to search for funds
 
 The categories that we want for logged-in users:
 
 User group | Notes
 ---|---
 Admins |
-Members | Includes applicants for funds
-Non-members | Includes applicants for funds
+Members |
+Non-members | 
 
-### Storage of user information
+Applicants for funds can be members or non-members
+
+## Storage of user information
 
 Name | Priority | Notes
 ---|---|---
-Email | Essential
-Password | Essential
-Country | Low?
-Gender | Low?
-Age | Low?
+Email | Essential |
+Password | Essential |
+Country | Low |
+Gender | Low |
+Age | Low |
 TBD: More? |
 
-### Recurring payments visible for admins
+## One-time donations visible for admins
+* Priority:
 
-### Recurring payments visible for user
+## One-time donations visible for user
+* Priority:
 
-### One-time donations visible for admins
-
-### One-time donations visible for user
-
-### Recurring payments
+## Recurring payments
 * Priority: High
 * Description: Payments that are 
 * Risk at system change: 
 * Dependencies: 
 * Code: 
 
-### Connecting recurring payments to membership
+## Recurring payments visible for admins
+* Priority: Medium
+* Description: Admins can see if a user is currently a member
+* Limitation: Please note that this does not cover a nice presentation, for example the admin may not be able to get a list of all current members. If we want this functionality it's best to put into a separate requirement. This requirement - as with other reqs - only covers the most basic functionality, in this case the possibility to see if a user is making recurring payments
+
+## Recurring payments visible for user
+* Priority:
+
+## Connecting recurring payments to membership
 * Priority: (Tord's guess: High)
 
-### Allowing memberships without payments
-* *Is this something that we still want?*
+## Allowing memberships without payments
+* ***Question: Is this something that we still want?***
 
-### Different recurring payment amounts depending on country
+## Different recurring payment amounts depending on country
 
-### Storing history of recurring payments for each user
+***Question: How many groups of countries do we want?***
 
-### Making one-time donations
+## Storing history of recurring payments for each user
 
-### Connecting one-time donations to membership
+## Making one-time donations
 
-### Storing history of one-time donations for each user
+## Connecting one-time donations to membership
+
+## Storing history of one-time donations for each user
 * Priority: (Tord's guess: Low or medium)
 * Description: 
 
-
-### Yearly payments
+## Yearly payments
 * Priority: Medium
 * Description: Payments are done each year instead of each month to decrease overhead
 
-### Payment (both recurring and donation) integration with Stripe
+## Stripe integration for payments (both recurring and donation)
 * Priority: High
 * Description: 
 
-### Voting
-* Priority: Essential
-* 
-### Applying for funds
+## Applying for funds
+
 
 # Non-functional reqs
 
