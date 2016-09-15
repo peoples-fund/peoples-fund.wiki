@@ -38,9 +38,12 @@ Priorities: Low, Medium, High, Essential
 
 ### User group 3: Members
 
-
 ### Store user email
 and password
+* Priority: High
+
+### Store user country
+* Priority: Low
 
 ### Store _______
 
