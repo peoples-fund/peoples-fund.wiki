@@ -1,10 +1,6 @@
 
 # Introduction
 
-## Target groups for this document
-
-Both tech and non-tech people. **This document can be seen as the "interface" between these two groups**, it is therefore important that both groups understand it and that the language used is not too technical
-
 ## Context
 
 The People's Fund has various ways to communicate outward:
@@ -20,9 +16,9 @@ The People's Fund has various ways to communicate outward:
 ## References
 [http://thepeoples.fund/](http://thepeoples.fund/)
 
-## Objectives
+## Mission statement / Manifesto
 
-Building a website for the People's Fund for Global Health and Development
+TBD
 
 # Target groups
 
@@ -50,3 +46,24 @@ Our primary rating and voting group: We aim for this to be our major membership 
 
 ## Country ambassadors
 * Priority: Low
+
+## ??? TBD: People Applying for funding ???
+* Priority: Medium
+* Target roles:
+* Considerations:
+
+## Administrators of the website
+* Priority: Low
+* Target roles: Extracting information about donations and memberships, Maintaining the information on the website
+* Considerations: 
+
+# Scenarios
+("Use cases")
+
+For example: ___________________
+
+TBD
+
+# User reqs
+
+TBD
