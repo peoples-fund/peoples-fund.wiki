@@ -36,10 +36,8 @@ The categories that we want for logged-in users:
 User group | Notes
 ---|---
 Admins |
-Applicants |
-Members |
-Non-members |
-
+Members | Includes applicants for funds
+Non-members | Includes applicants for funds
 
 ### Storage of user information
 
