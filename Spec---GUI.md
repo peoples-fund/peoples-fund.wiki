@@ -30,6 +30,19 @@ To keep the reader's eyes peeled and create footholds while reading, and give ea
 
 * Priority: low
 
+## Low to medium bandwidth
+* Priority: medium/high
+* Note: This requirement was moved from the non-functional section of the general req spec
+
+## Mobile version
+* Priority: medium/high
+* Note: This requirement was moved from the non-functional section of the general req spec
+
+"Responsive" website theme
+
+We would like to use the mobile version of the website as a low-bandwidth version
+
+
 ***
 
 # Appendix A: Websites we like
