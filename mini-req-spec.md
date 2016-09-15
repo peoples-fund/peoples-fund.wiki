@@ -1,3 +1,4 @@
+Document version: 0.0.1
 
 # Requirements limited
 Requirements for "version 0.1" of the People's Fund Website. Please note that these may change in the future, especially the functional (and more technical) requirements. This *may result in data loss* and other consequences in the future if we (for example) change technical systems
@@ -26,20 +27,24 @@ These are closer to the tech
 Priorities: Low, Medium, High, Essential
 
 ### Website profile/login/membership
-Priority: High
-Knowing which members are registered on the website
+* Priority: (Tord's guess: High)
+* Description: Knowing which members are registered on the website
+* Future: *This will be the important interface in the future* if we want users to vote, or if we want people to search for fund
 
 ###
 
 ### Recurring payments
-Priority: High
-Description: Payments that are 
-Risk at system change: 
-Dependencies: 
-Code: 
+* Priority: High
+* Description: Payments that are 
+* Risk at system change: 
+* Dependencies: 
+* Code: 
 
 ### Connecting recurring payments to membership
-Priority: (Tord's guess: High)
+* Priority: (Tord's guess: High)
+
+### Allowing memberships without payments
+* *Is this something that we still want?*
 
 ### Storing history of recurring payments for each user
 
@@ -48,14 +53,23 @@ Priority: (Tord's guess: High)
 ### Connecting one-time donations to membership
 
 ### Storing history of one-time donations for each user
-Priority: (Tord's guess: Low or medium)
-Description: 
+* Priority: (Tord's guess: Low or medium)
+* Description: 
 
 
-#### Yearly payments
+### Yearly payments
 * Priority: Medium
 * Description: Payments are done each year instead of each month to decrease overhead
 
+### Payment (both recurring and donation) integration with Stripe
+* Priority: High
+* Description: 
+
 ## Risks
 
+## Future
 
+### Voting
+* Priority: Essential
+* 
+### Applying for funds
