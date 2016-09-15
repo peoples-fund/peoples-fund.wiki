@@ -14,11 +14,8 @@ The People's Fund has various ways to communicate outward:
 ## Scope
 
 ## References
-[http://thepeoples.fund/](http://thepeoples.fund/)
+[http://peoplesfundglobal.org/](http://peoplesfundglobal.org/)
 
-## Mission statement / Manifesto
-
-TBD
 
 # Target groups
 
