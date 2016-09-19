@@ -8,16 +8,24 @@ Meets these requirements:
 * _____
 
 The paid version:
-* Costs _____
+* Costs [$100 or $200 per year](http://www.paidmembershipspro.com/pricing/)
 * Gives automatic updates
+
+*There is also an open source version with all features, but it may not be possible to automatically update it. TBD Tord: Research this*
+
+https://github.com/moonstonemedia/WP-Simple-Pay-Lite-for-Stripe
 
 ## WP Simple Pay Lite for Stripe
 https://wordpress.org/plugins/stripe/
 
+https://github.com/moonstonemedia/WP-Simple-Pay-Lite-for-Stripe
+
 The paid version:
-* Costs [$30/year](https://wpsimplepay.com/#pricing)
+* Costs [$30 - $150 per year](https://wpsimplepay.com/#pricing)
 * Gives automatic updates
 * ***Let customers enter an amount***
+
+*There is also an open source version, but it may not be possible to automatically update it. TBD Tord: Research this*
 
 
 From their website:
