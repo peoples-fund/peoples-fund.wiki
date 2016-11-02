@@ -7,3 +7,14 @@ Template for contacting the photographer and asking permission to use her/his ph
 > Kind Regards,
 > Tord
 
+
+## Images
+
+### Image 1
+
+Status: Asked for permission, awaiting answer
+
+![https://farm6.staticflickr.com/5137/5405595088_bfcd9530ec_m_d.jpg](https://farm6.staticflickr.com/5137/5405595088_bfcd9530ec_m_d.jpg)
+
+### Image 2
+
