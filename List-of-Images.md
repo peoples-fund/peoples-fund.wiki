@@ -1,0 +1,9 @@
+
+Template for contacting the photographer and asking permission to use her/his photo:
+
+> Hi, my name is Tord Dellsén, and i'm helping a new non-profit organization with their website. We have had a hard time finding good images but after searching using the creativecommonns.org search engine i found one of your photos:
+> https://www.flickr.com/photos/attawayjl/5405595088/
+> I wanted to ask if you are ok with us using this image? If so, how do you want us to give credit to you? Also, are you ok with us rescaling the image or changing it in other ways?
+> Kind Regards,
+> Tord
+
