@@ -1,5 +1,17 @@
 
-Template for contacting the photographer and asking permission to use her/his photo:
+## Resources
+
+### Wikimedia meta listing
+https://commons.wikimedia.org/wiki/Commons:Free_media_resources/Photography
+
+### Media club South Africa: Development
+http://www.mediaclubsouthafrica.com/development
+
+Terms of use: http://www.mediaclubsouthafrica.com/image-library-terms-and-conditions-of-use
+
+
+## Template for contacting..
+..the photographer and asking permission to use her/his photo:
 
 > Hi, my name is Tord Dellsén, and i'm helping a new non-profit organization with their website. We have had a hard time finding good images but after searching using the creativecommonns.org search engine i found one of your photos:
 > https://www.flickr.com/photos/attawayjl/5405595088/
