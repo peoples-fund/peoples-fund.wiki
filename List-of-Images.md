@@ -34,3 +34,10 @@ Preview:
 
 ### Image 2
 
+
+## Albums
+
+### From Botswana
+https://www.flickr.com/photos/fredericsalein/albums/72157625806494343
+
+
