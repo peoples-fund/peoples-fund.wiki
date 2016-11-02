@@ -34,6 +34,13 @@ Preview:
 
 ### Image 2
 
+Status: Asked for permission, awaiting answer
+
+Source: https://www.flickr.com/photos/fredericsalein/5398108435/
+
+![](https://farm6.staticflickr.com/5011/5398108435_db53e5328a_z_d.jpg)
+
+### Image 3
 
 ## Albums
 
