@@ -9,6 +9,10 @@ http://www.mediaclubsouthafrica.com/development
 
 Terms of use: http://www.mediaclubsouthafrica.com/image-library-terms-and-conditions-of-use
 
+### User search on Flickr
+
+https://www.flickr.com/search/people/?username=africa
+
 
 ## Template for contacting..
 ..the photographer and asking permission to use her/his photo:
