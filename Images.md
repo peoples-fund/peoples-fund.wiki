@@ -42,6 +42,17 @@ Source: https://www.flickr.com/photos/fredericsalein/5398108435/
 
 ### Image 3
 
+Status: Have not asked for permission yet (see note below for thoughts)
+
+Notes: I'm not sure if this is a good image because of the state of the housing there. On the other hand the image indicates a liveliness and has green areas as well which is nice
+
+Source: https://www.flickr.com/photos/baronreznik/25467864490/
+
+![](https://farm2.staticflickr.com/1590/25467864490_215d451882_z_d.jpg)
+
+### Image 4
+
+
 ## Albums
 
 ### From Botswana
