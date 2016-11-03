@@ -17,6 +17,7 @@ Activity | Description | Status
 --- | --- | ---
 User feedback | Feedback on the website design | Not started
 Documentation | Technical documentation for future maintainers of the website | Not started
+Risk assessment | - | https://github.com/peoples-fund/peoples-fund/wiki/Risks
 
 ## Communication
 
