@@ -1,6 +1,6 @@
 Welcome to the peoples-fund wiki!
 
-# Project status and overview
+## Project status and overview
 
 Activity | Description | Status |
 --- | --- | --- | ---
@@ -11,18 +11,18 @@ Activity | Description | Status |
 5. Testing | Parts examples: Security, Performance, Mobile and desktop, Browsers, etc | Not started | 
 6. Maintenance and deployment | - | Not started
 
-## Other activities
+### Other activities
 
 Activity | Description | Status
 --- | --- | ---
 User feedback | Feedback on the website design | Not started
 Documentation | Technical documentation for future maintainers of the website | Not started
 
-# Communication
+## Communication
 
 [Google Group](https://groups.google.com/forum/#!forum/peoples-fund-web-development)
 
-# People involved
+## People involved
 
 Name | Project roles | Tech skills (experience: 1-5) | Time zone
 ---|---|---|---|---
