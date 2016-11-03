@@ -3,10 +3,16 @@
 
 ## Web platform: Drupal
 
+### Modules
+
 ## CiviCRM
 
-3rd party extension to CiviCRM:
-http://civicrm.stackexchange.com/questions/tagged/stripe
+3rd party extension to CiviCRM: http://civicrm.stackexchange.com/questions/tagged/stripe
+
+### Stripe Payment Processor
+https://github.com/drastik/com.drastikbydesign.stripe
+
+***Please note: This is probably the weakest link in the website back-end since this is a 3rd party extension***
 
 ## Front-end framework: Bootstrap
 Through the drupal-bootstrap theme
