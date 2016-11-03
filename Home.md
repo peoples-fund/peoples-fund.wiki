@@ -4,8 +4,8 @@ Welcome to the peoples-fund wiki!
 
 Activity | Description | Status |
 --- | --- | --- | ---
-1. Requirements analysis | Communication interface between tech and non-tech people | Completed |
-2. Tech architecture | Web (CMS) platform | Completed |
+1. Requirements analysis | Communication interface between tech and non-tech people | Completed: [req-spec](https://github.com/peoples-fund/peoples-fund/blob/master/docs/req-spec.md) |
+2. Tech architecture | Web (CMS) platform | Completed but documentation is needed |
 3. Design | (Graphical) Theme | Ongoing | 
 4. Construction | Building the website, including programming | Ongoing | 
 5. Testing | Parts examples: Security, Performance, Mobile and desktop, Browsers, etc | Not started | 
