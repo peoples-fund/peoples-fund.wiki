@@ -6,11 +6,15 @@
 ## Search
 * Meta search: https://search.creativecommons.org/
 * Flickr: https://www.flickr.com/search/
+* http://photopin.com/ - Recommended by limedaring in design lecture
+* https://unsplash.com/ - Recommended by limedaring in design lecture
 
 Ideas for search terms: "food security", "africa", "village", ("drone", "aerial")
 
 
 ## Photographers
+
+If I find a good photo I like to check who the photographer is and see if she has any more photos published that we can use
 
 
 ## Albums
