@@ -64,3 +64,10 @@ A template for contacting the photographer and asking permission to use her/his 
 > I wanted to ask if you are ok with us using this image? If so, how do you want us to give credit to you? Also, are you ok with us rescaling the image or changing it in other ways?
 > Kind Regards,
 > Tord
+
+### Appendix B: Giving media credit
+
+* ~~[WP Media Credit](https://wordpress.org/plugins/media-credit/)~~
+* ~~[WP Credit Tracker](https://wordpress.org/plugins/credit-tracker/)~~
+* ~~[WP ACF Media Credit](https://wordpress.org/plugins/acf-media-credit/)~~
+* ~~https://wordpress.org/plugins/featured-image-caption/~~
