@@ -16,8 +16,8 @@ Activity | Description | Status |
 Activity | Description | Status
 --- | --- | ---
 User feedback | Feedback on the website design | Not started
-Documentation | Technical documentation for future maintainers of the website | Not started
-Risk assessment | - | [docs/risks.md](https://github.com/peoples-fund/peoples-fund/blob/master/docs/risks.md)
+Documentation | Technical documentation for future maintainers of the website | Started
+Risk assessment | - | Started: [docs/risks.md](https://github.com/peoples-fund/peoples-fund/blob/master/docs/risks.md)
 
 ## Communication
 
