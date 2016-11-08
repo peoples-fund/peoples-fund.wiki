@@ -6,8 +6,10 @@
 ## Search
 * Meta search: https://search.creativecommons.org/
 * Flickr: https://www.flickr.com/search/
-* http://photopin.com/ - Recommended by limedaring in design lecture
+* **http://photopin.com/** - Recommended by limedaring in design lecture
 * https://unsplash.com/ - Recommended by limedaring in design lecture
+* http://publicdomainpictures.net/
+* http://www.freeimages.com/
 
 Ideas for search terms: "food security", "africa", "village", ("drone", "aerial")
 
