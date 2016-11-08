@@ -11,7 +11,7 @@
 * http://publicdomainpictures.net/
 * http://www.freeimages.com/
 
-Ideas for search terms: "food security", "africa", "village", ("drone", "aerial")
+Ideas for search terms: "food security", "africa", "village", ("drone", "aerial"), "african", "produce"
 
 
 ## Photographers
