@@ -38,7 +38,7 @@ Source: https://www.flickr.com/photos/attawayjl/5405595088/
 
 ### Image 2
 
-Status: Asked for permission, awaiting answer
+Status: Asked for permission, ok to use if we give name, license and link to personal flickr. (Also ok to use other images from the same photographer when providing the same details, i assume this is for the photos with the same or a similar license). We are also allowed to rescale
 
 Source: https://www.flickr.com/photos/fredericsalein/5398108435/
 
