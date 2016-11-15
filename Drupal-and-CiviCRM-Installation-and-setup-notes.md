@@ -49,3 +49,21 @@ https://wiki.civicrm.org/confluence/display/CRMDOC/Drupal+installation+and+confi
 https://docs.civicrm.org/user/en/stable/
 
 User guide supplement: https://wiki.civicrm.org/confluence/display/CRMDOC/User+guide+supplement
+
+### Ckeditor
+
+On this page "http://peoplesfund.s801.sureserver.com/admin/config/media/imce" the administrator has to be set to a profile, it's not enough for the site maintanence account to be set to a profile
+
+*This is strange because on my test server (at arvixe) this does not have to be done*
+
+For more information and help with other things related to IMCE and ckeditor
+
+#### Dependencies
+
+Lots of dependencies:
+* ICME
+* CkEditor
+* ___
+* ___
+
+
