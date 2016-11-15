@@ -40,3 +40,12 @@ http://peoplesfund.s801.sureserver.com/civicrm/admin/setting/preferences/display
 ### Incompatible Drupal modules
 
 http://peoplesfund.s801.sureserver.com/civicrm/admin
+
+
+### Installation and config example
+https://wiki.civicrm.org/confluence/display/CRMDOC/Drupal+installation+and+configuration+example
+
+### CiviCRM admin guide
+https://docs.civicrm.org/user/en/stable/
+
+User guide supplement: https://wiki.civicrm.org/confluence/display/CRMDOC/User+guide+supplement
