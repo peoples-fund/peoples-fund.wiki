@@ -37,3 +37,6 @@ http://openid.net/
 http://peoplesfund.s801.sureserver.com/civicrm/admin/setting/preferences/display
 
 
+### Incompatible Drupal modules
+
+http://peoplesfund.s801.sureserver.com/civicrm/admin
