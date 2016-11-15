@@ -14,3 +14,6 @@
 14. Tord tests that fake money can be donated with a test account
 15. Tord tests that real money can be donated
 16. Everyone is happy! :)
+
+Additional tasks:
+* Tord goes through the issue list to see if there are additional things that needs to be done
