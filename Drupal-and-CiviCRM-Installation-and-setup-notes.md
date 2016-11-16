@@ -63,7 +63,7 @@ For more information and help with other things related to IMCE and ckeditor
 Lots of dependencies:
 * ICME
 * CkEditor
-* ___
+* Media: https://www.drupal.org/project/media
 * ___
 
 
