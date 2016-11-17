@@ -19,3 +19,4 @@
 
 Additional tasks:
 * Tord goes through the issue list to see if there are additional things that needs to be done
+* Tord checks http/https links
