@@ -13,6 +13,9 @@ Lecture by [limedaring](https://twitter.com/limedaring)
 * Palettes: http://www.colourlovers.com/
 * Shading: http://colllor.com/
 
+### Font size
+* **https://pearsonified.com/typography/**
+
 ### Fonts and glyphs/icons
 * http://fontawesome.io/
 * http://getbootstrap.com/components/#glyphicons
