@@ -6,5 +6,6 @@ http://drupal.stackexchange.com/questions/141538/right-way-to-start-with-a-boots
 
 Theme and sub-theme location: /sites/all/themes/
 
-Please note: theme settings in the lower part of the admin->appearance interface is covered outside of the theme or sub-theme settings
+Please note: Theme settings in the lower part of the admin->appearance interface is covered outside of the theme or sub-theme settings
 
+Please note: Don't forget to clear caches after updating the css for example. There is a cache under "configuration" -> "performance" in drupal, and there's also a browser cache
