@@ -2,6 +2,8 @@
 
 **http://drupal-bootstrap.org/api/bootstrap/docs!subtheme!README.md/group/subtheme/7**
 
+http://drupal.stackexchange.com/questions/141538/right-way-to-start-with-a-bootstrap-subtheme
+
 Theme and sub-theme location: /sites/all/themes/
 
 Please note: theme settings in the lower part of the admin->appearance interface is covered outside of the theme or sub-theme settings
