@@ -7,8 +7,9 @@
 
 ### Docs
 * https://www.drupal.org/docs/7
-* **https://www.drupal.org/docs/develop**
-* **https://www.drupal.org/docs/7/theming**
+* https://www.drupal.org/docs/develop
+* https://www.drupal.org/docs/7/theming
+  * **https://www.drupal.org/docs/7/theming/creating-a-sub-theme**
 
 ### API
 * Reference: https://api.drupal.org/api/drupal/7.x
