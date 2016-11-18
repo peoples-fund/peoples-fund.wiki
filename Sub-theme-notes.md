@@ -2,6 +2,8 @@
 
 **http://drupal-bootstrap.org/api/bootstrap/docs!subtheme!README.md/group/subtheme/7**
 
+Theme settings: http://drupal-bootstrap.org/api/bootstrap/docs%21subtheme%21settings.md/group/subtheme_settings/7
+
 http://drupal.stackexchange.com/questions/141538/right-way-to-start-with-a-bootstrap-subtheme
 
 Theme and sub-theme location: /sites/all/themes/
