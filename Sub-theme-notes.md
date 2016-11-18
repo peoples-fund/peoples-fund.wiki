@@ -8,4 +8,4 @@ Theme and sub-theme location: /sites/all/themes/
 
 Please note: Theme settings in the lower part of the admin->appearance interface is covered outside of the theme or sub-theme settings
 
-Please note: Don't forget to clear caches after updating the css for example. There is a cache under "configuration" -> "performance" in drupal, and there's also a browser cache
+Please note: Don't forget to clear caches after updating the css for example. There is a cache under "configuration" -> "performance" in drupal, and there's also a browser cache For google chrome the browser cache can be cleared more quickly by pressing ctrl+shift+delete (source: http://www.howtogeek.com/183786/what-is-the-fastest-way-to-clear-the-cache-and-cookies-in-google-chrome/ )
