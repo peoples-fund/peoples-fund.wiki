@@ -22,6 +22,8 @@ Lecture by [limedaring](https://twitter.com/limedaring)
 * http://hellohappy.org/beautiful-web-type/
 * https://www.typewolf.com/
 
+### Favicon
+* http://www.favicon.cc/
 
 ## Principles
 
