@@ -11,11 +11,10 @@
 `define( 'CIVICRM_UF_BASEURL', 'http://42.42.42.42' );`
 11. **Frederik purchases an ssl certificate for the site https://civihosting.com/sslpurch**
 12. Tord verifies that everything is working ok
-13. Tord installs CiviCRM on the new system
-14. Tord installs the Stripe plugin for CiviCRM and sets up the plugin
-15. Tord tests that fake money can be donated with a test account
-16. Tord tests that real money can be donated
-17. Everyone is happy! :)
+13. Tord installs the Stripe plugin for CiviCRM and sets up the plugin
+14. Tord tests that fake money can be donated with a test account
+15. Tord tests that real money can be donated
+16. Everyone is happy! :)
 
 Additional tasks:
 * Tord goes through the issue list to see if there are additional things that needs to be done
