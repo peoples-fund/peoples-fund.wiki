@@ -5,11 +5,11 @@
 5. Tord adds links between pages. Important that they are not absolute if we want them to work after the domain name update (see below)
 6. Frederik creates a logo (or logos) with high quality (i have the original .ai files but cannot work with them) and Tord adds this to the site
 7. Frederik approves the new site
-8. **Tord asks CiviHosting for the pointing of the peoplesfundglobal.org domain name to be done to the new site.**  *After this the old WP site cannot be reached (easily), instead people will arrive at the new site*
-9. Tord asks CiviHosting to update the settings file for Drupal so that it works with the new domain name https://www.drupal.org/node/2150059
+8. Tord asks CiviHosting for the pointing of the peoplesfundglobal.org domain name to be done to the new site.  *After this the old WP site cannot be reached (easily), instead people will arrive at the new site*
+9. ~~Tord asks CiviHosting to update the settings file for Drupal so that it works with the new domain name https://www.drupal.org/node/2150059~~
 10. Tord updates the CiviCRM settings as well: In civicrm.settings.php:
 `define( 'CIVICRM_UF_BASEURL', 'http://42.42.42.42' );`
-11. Frederik purchases an ssl certificate for the site https://civihosting.com/sslpurch
+11. **Frederik purchases an ssl certificate for the site https://civihosting.com/sslpurch**
 12. Tord verifies that everything is working ok
 13. Tord installs CiviCRM on the new system
 14. Tord installs the Stripe plugin for CiviCRM and sets up the plugin
@@ -20,3 +20,5 @@
 Additional tasks:
 * Tord goes through the issue list to see if there are additional things that needs to be done
 * Tord checks http/https links
+  * Including for the `/www/www/sites/default/civicrm.settings.php` file
+
