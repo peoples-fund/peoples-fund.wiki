@@ -9,9 +9,10 @@
 9. ~~Tord asks CiviHosting to update the settings file for Drupal so that it works with the new domain name https://www.drupal.org/node/2150059~~
 10. Tord updates the CiviCRM settings as well: In civicrm.settings.php:
 `define( 'CIVICRM_UF_BASEURL', 'http://42.42.42.42' );`
-11. **Frederik purchases an ssl certificate for the site https://civihosting.com/sslpurch**
+11. Frederik purchases an ssl certificate for the site https://civihosting.com/sslpurch
 12. Tord verifies that everything is working ok
 13. Tord installs the Stripe plugin for CiviCRM and sets up the plugin
+14. **Tord and Frederik does the setup of the CiviContribute contribution page**
 14. Tord tests that fake money can be donated with a test account
 15. Tord tests that real money can be donated
 16. Everyone is happy! :)
