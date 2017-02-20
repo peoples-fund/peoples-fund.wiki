@@ -21,6 +21,8 @@ General strategy:
   * CiviCRM pages (internal)
 * Other:
   * Menu system navigation
+  * Performance
+    * For people outside Europe and North America
 
 ## Static pages - tcp-static
 
