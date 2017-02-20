@@ -5,7 +5,9 @@ Test              | Result | Browser/OS  | Tester | Notes
 tc static pages   | OK     | CD56/Lu16   | Tord   |
 tc static pages   | OK     | CA55/Andr4  | Tord   |
 
-*Please add new test runs to the end of the list*
+*Please add the results of new test runs to the end of the list*
+
+You can find the test cases [here](https://github.com/peoples-fund/peoples-fund/tree/master/docs/manual-testing)
 
 Legend:
 * Browsers:
