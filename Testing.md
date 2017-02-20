@@ -4,6 +4,7 @@ Test              | Result | Browser/OS  | Tester | Notes
 ----------------- | ------ | ----------- | ------ | -----
 tc static pages   | OK     | CD56/Lu16   | Tord   |
 tc static pages   | OK     | CA55/Andr4  | Tord   |
+tc js page        | OK     | CD56/Lu16   | Tord   |
 
 *Please add the results of new test runs to the end of the list*
 
