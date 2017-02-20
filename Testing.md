@@ -1,3 +1,23 @@
+# Test record
+
+Test              | Result | Browser/OS  | Tester 
+----------------- | ------ | ----------- | ------
+tc static pages   | OK     | CD56/Lu16   | Tord
+tc static pages   | OK     | CA55/Andr4  | Tord
+
+*Please add new test runs to the end of the list*
+
+Legend:
+* CD: Chrome Desktop
+* CA: Chrome on Android
+* Lu: Lubuntu
+* Andr: Android
+
+We have left these out:
+* Date
+* Test protocol
+
+
 # Tools
 
 * https://www.equafy.com/ - Cross-OS, requires Firefox
@@ -27,26 +47,6 @@ General strategy:
   * Backup and restore
   * *Security*
 
-## Static pages - tcp-static
-
-1. Go to peoplesfundglobal.org
-2. Verify that everything is loaded
-  * You see the logotype
-  * You see the heart
-  * You see the footer in turquoise
-  * You see the red area in the middle 
-3. Click on "Who we are" in the menu (on a mobile you have to bring this menu up by clicking on the three horizontal lines)
-4. A new page is now shown
-  * On desktop: On the left side there are a couple of links
-  * On mobile: At the top of the page there are a couple of links
-  * In the middle of the page there is a text with a text size that makes it easier to read
-5. Click on country ambassadors
-6. Verify that you can see "breadcrumbs" (a horizontal area showing where you are in the website structure)
-7. (Desktop only:) Click on "Who we are" and then "Management"
-8. (Desktop only:) Verify that you get to the "Management" page
-
-## 
-
 ## Membership 1 - JS
 
 ## Membership 2 - ____
@@ -61,7 +61,4 @@ Run these tests with different browsers:
 ***Each test should be run on at least one desktop browser and at least one mobile browser***
 
 ## 
-
-# Record
-
 
