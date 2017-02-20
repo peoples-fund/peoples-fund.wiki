@@ -1,17 +1,24 @@
 # Test record
 
-Test              | Result | Browser/OS  | Tester 
------------------ | ------ | ----------- | ------
-tc static pages   | OK     | CD56/Lu16   | Tord
-tc static pages   | OK     | CA55/Andr4  | Tord
+Test              | Result | Browser/OS  | Tester | Notes
+----------------- | ------ | ----------- | ------ | -----
+tc static pages   | OK     | CD56/Lu16   | Tord   |
+tc static pages   | OK     | CA55/Andr4  | Tord   |
 
 *Please add new test runs to the end of the list*
 
 Legend:
-* CD: Chrome Desktop
-* CA: Chrome on Android
-* Lu: Lubuntu
-* Andr: Android
+* Browsers:
+  * CD: Chrome Desktop
+  * CA: Chrome on Android
+  * FD: Firefox Desktop
+  * OD: Opera Desktop
+  * OI: Opera on iOS
+* Operating systems:
+  * Lu: Lubuntu
+  * Andr: Android
+  * Win: Windows
+  * Mac: MacOS
 
 We have left these out:
 * Date
