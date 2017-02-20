@@ -53,6 +53,8 @@ Run these tests with different browsers:
 * _____
 * _____
 
+***Each test should be run on at least one desktop browser and at least one mobile browser***
+
 ## 
 
 # Record
