@@ -23,6 +23,9 @@ General strategy:
   * Menu system navigation
   * Performance
     * For people outside Europe and North America
+  * ~~Load~~
+  * Backup and restore
+  * *Security*
 
 ## Static pages - tcp-static
 
