@@ -48,10 +48,13 @@ General strategy:
 
 ## Browser compat
 
+Run these tests with different browsers:
+* _____
+* _____
+* _____
 
 ## 
 
 # Record
-
 
 
