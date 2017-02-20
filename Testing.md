@@ -20,7 +20,7 @@ Legend:
   * Win: Windows
   * Mac: MacOS
 
-We have left these out:
+We have left these out from the table but may add them later on:
 * Date
 * Test protocol
 
