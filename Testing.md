@@ -1,10 +1,16 @@
 # Test record
 
-Test              | Result | Browser/OS  | Tester | Notes
------------------ | ------ | ----------- | ------ | -----
-tc static pages   | OK     | CD56/Lu16   | Tord   |
-tc static pages   | OK     | CA55/Andr4  | Tord   |
-tc js page        | OK     | CD56/Lu16   | Tord   |
+Test              | Result | Browser/OS         | Tester | Notes
+----------------- | ------ | -----------        | ------ | -----
+tc static pages   | OK     | CD56/Lu16          | Tord   |
+tc static pages   | OK     | CA55/Andr4         | Tord   |
+tc js page        | OK     | CD56/Lu16          | Tord   |
+tc js page        | OK     | OD43/MacOS10.10.5  | Fred   |
+tc js page        | OK     | FD43/MacOS10.10.5  | Fred   |
+tc static pages   | OK     | OD43/MacOS10.10.5  | Fred   |
+tc static pages   | OK     | FD43/MacOS10.10.5  | Fred   |
+tc static pages   | OK     | SI/iOS10.2.1       | Fred   |
+tc js pages       | OK     | SI/iOS10.2.1       | Fred   |
 
 *Please add the results of new test runs to the end of the list*
 
@@ -17,11 +23,13 @@ Legend:
   * FD: Firefox Desktop
   * OD: Opera Desktop
   * OI: Opera on iOS
+  * SI: Safari on iOS
 * Operating systems:
   * Lu: Lubuntu
   * Andr: Android
   * Win: Windows
   * Mac: MacOS
+  * iOS: iOS
 
 We have left these out from the table but may add them later on:
 * Date
