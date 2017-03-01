@@ -11,6 +11,8 @@ tc static pages   | OK     | OD43/MacOS10.10.5  | Fred   |
 tc static pages   | OK     | FD43/MacOS10.10.5  | Fred   |
 tc static pages   | OK     | SI/iOS10.2.1       | Fred   |
 tc js pages       | OK     | SI/iOS10.2.1       | Fred   |
+tc static pages   | OK     | OI/iOS10.2.1       | Fred   |
+tc js pages       | OK     | OI/iOS10.2.1       | Fred   |
 
 *Please add the results of new test runs to the end of the list*
 
