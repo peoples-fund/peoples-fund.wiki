@@ -13,6 +13,7 @@ tc static pages   | OK     | SI/iOS10.2.1       | Fred   |
 tc js pages       | OK     | SI/iOS10.2.1       | Fred   |
 tc static pages   | OK     | OI/iOS10.2.1       | Fred   |
 tc js pages       | OK     | OI/iOS10.2.1       | Fred   |
+tc informal performance | OK | -             | Various | Several people in different counties have run the tests and all say that the performance is equal or better than other sites
 
 *Please add the results of new test runs to the end of the list*
 
